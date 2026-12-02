@@ -15,7 +15,7 @@ logs what every step cost, takes direction from your comments, and learns from i
 
 <a href="docs/proof/video/software-factory-16x9.mp4"><img src="docs/proof/video/poster.jpg" alt="Play the 83-second video: one real issue to merged pull request in 2 minutes 38 seconds" width="85%"></a>
 
-**▶ [Watch the 83-second video](docs/proof/video/software-factory-16x9.mp4)** ([vertical cut](docs/proof/video/software-factory-9x16.mp4)): one real issue to a merged PR, built from the run's own record.
+**▶ [Watch the 83-second video](docs/proof/video/software-factory-16x9.mp4)** ([with narration](docs/proof/video/software-factory-16x9-narrated.mp4), [vertical cut](docs/proof/video/software-factory-9x16.mp4)): one real issue to a merged PR, built from the run's own record.
 
 <img src="docs/images/pipeline.svg" alt="Pipeline: issue, triage, optional spec, implement, verify, optional browser check, review, pull request, with a feedback loop back to implement and a memory of lessons" width="100%">
 
